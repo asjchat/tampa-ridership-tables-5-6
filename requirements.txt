@@ -1,0 +1,6 @@
+# Versions the tables were produced with (Python 3.13)
+pandas==3.0.0
+numpy==2.4.2
+statsmodels==0.14.6
+scikit-learn==1.7.2
+pyarrow==20.0.0
